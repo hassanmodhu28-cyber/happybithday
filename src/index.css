@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 2%;
+    --foreground: 40 14% 95%;
+    --card: 0 0% 10%;
+    --card-foreground: 40 14% 95%;
+    --popover: 0 0% 2%;
+    --popover-foreground: 40 14% 95%;
+    --primary: 33 32% 64%;
+    --primary-foreground: 0 0% 2%;
+    --secondary: 30 6% 64%;
+    --secondary-foreground: 40 14% 95%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 24 6% 64%;
+    --accent: 33 32% 64%;
+    --accent-foreground: 0 0% 2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 33 32% 64%;
+    --radius: 0.25rem;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: #050505;
+    color: #F5F5F0;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-body {
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .font-accent {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+/* Scroll hint bounce */
+@keyframes bounce-chevron {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+.animate-bounce-chevron {
+  animation: bounce-chevron 1.5s ease-in-out infinite;
+}
+
+/* Wax seal rotation */
+@keyframes seal-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-seal-rotate {
+  animation: seal-rotate 4s linear infinite;
+}
+
+/* Pulse for click hint */
+@keyframes pulse-finger {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.animate-pulse-finger {
+  animation: pulse-finger 1.5s ease-in-out infinite;
+}
+
+/* Envelope flap */
+.envelope-flap {
+  transform-origin: top center;
+  backface-visibility: hidden;
+}
